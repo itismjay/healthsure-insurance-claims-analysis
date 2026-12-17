@@ -185,7 +185,7 @@ The Power BI dashboard provides an overview of:
 - Flag rates by provider specialty.
 - Flagged claim amounts by insurance type.
 
-![HealthSure Insurance Claims Dashboard](images/HealthSure Dashboard.png)
+![HealthSure Insurance Claims Dashboard](screenshots/HealthSure Dashboard.png)
 
 ## Project Limitations
 
